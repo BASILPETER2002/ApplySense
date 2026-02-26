@@ -1,0 +1,20 @@
+{
+    "weights": {
+        "skillOverlapWeight": 0.50,
+        "cognitiveMatchWeight": 0.30,
+        "marketGrowthWeight": 0.20,
+        "momentum": {
+            "velocityScale": 0.4,
+            "alignmentScale": 0.8,
+            "riskPenalty": 0.5
+        },
+        "zScore": {
+            "defaultMean": 0.40,
+            "defaultStdDev": 0.15
+        }
+    },
+    "metadata": {
+        "version": "2.0.0",
+        "description": "Dynamic weight tuning for algorithmic trajectory prediction without redeeming source code block."
+    }
+}
