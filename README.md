@@ -2,6 +2,15 @@
 
 ApplySense is a state-of-the-art career modeling and market fit engine designed to analyze a candidate's resume, calculate multi-dimensional skill vectors using AI, and mathematically compute their objective fit against real-time market centroids.
 
+## Why I Built This
+
+As a job seeker, I often felt uncertainty about:
+- Which skills to prioritize
+- Which markets were growing
+- Whether my trajectory was improving
+
+ApplySense models career direction using vector semantics and statistical normalization to reduce uncertainty through structured prediction.
+
 ## Features
 
 - **Document Ingestion & Parsing**: Native PDF parsing to extract raw candidate text while stripping Personally Identifiable Information (PII).
